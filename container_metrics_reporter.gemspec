@@ -8,7 +8,7 @@ Gem::Specification.new do |spec|
   spec.authors = ['SonicGarden']
   spec.summary = 'Report container cgroup metrics (memory, CPU) to Sentry via SolidQueue worker lifecycle hooks'
 
-  spec.required_ruby_version = '>= 3.0'
+  spec.required_ruby_version = '>= 3.3'
 
   spec.files = Dir['lib/**/*', 'LICENSE', 'README.md']
 
