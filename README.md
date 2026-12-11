@@ -31,7 +31,7 @@ ContainerMetricsReporter.configure do |config|
   config.collect_memory = true           # Whether to report memory usage
   config.collect_swap   = true           # Whether to report swap usage
   config.collect_cpu    = true           # Whether to report CPU usage
-  config.hostname       = "a3f2b1c4d5e6" # Defaults to $HOSTNAME or the first segment of Socket.gethostname
+  config.hostname       = ENV.fetch("HOSTNAME", Socket.gethostname).split(".").first # Value of the `hostname` attribute
 end
 ```
 
